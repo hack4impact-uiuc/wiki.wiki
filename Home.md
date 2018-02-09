@@ -2,7 +2,7 @@
 This is the wiki for most of the technologies we use at Hack4Impact, covering all sorts of information you will need to start developing along with some formal and explanatory documentation. You should be able to find most of your questions here. We generally use [Flask]() to build our backend REST API service, [Postgres]() as our persistent data store and [React]() as our Frontend Library. We've also used [GraphQL]() for the Backend to eliminate underfetching/overfetching and [MongoDB]() with React and [Relay]().
 
 ## Getting Started 
-First, you must install and setup Python and Node.js on your computer. Here are the docs for [Mac]() and [Windows](https://github.com/hack4impact-uiuc/wiki/wiki/Windows-Subsystem-for-Linux-Setup). You will need to understand the [Bash Command Line]() along with [Git]() and [Git Flow]() for version control and Team Development Collaboration.
+First, you must install and setup Python and Node.js on your computer. Here are the docs for [Mac]() and [Windows](https://github.com/hack4impact-uiuc/wiki/wiki/Windows-Subsystem-for-Linux-Setup). You will need to understand the [Bash Command Line]() along with [Git]() and [Git Flow]() for version control and Team Development Collaboration. In addition, read up on [conventions] on development in general. 
 
 ## Don't get Lost
 If you have any questions, check the FAQS and Glossary.
