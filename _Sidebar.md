@@ -5,7 +5,7 @@
 
 
 ### Python
-- [[Learning Python]]
+- [Learning Python](https://www.learnpython.org/)
 
 ### Javascript
 - [[Learning Javascript]]
