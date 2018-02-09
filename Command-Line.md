@@ -9,6 +9,7 @@ Commands have the form:
 ```
 $ command -flag(s) argument(s)
 ```
+The `$` indicates that you are working in the command line of a Unix based system and is not part of the command.
 
 Here's some examples:
 ```
