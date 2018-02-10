@@ -15,7 +15,7 @@
 **Flask**
 
 - [[Flask Intro]]
-- [[Flask Resources]]
+- [Database Interactions and TroubleShooting](https://github.com/tko22/flask-boilerplate/blob/master/docs/databases.md)
 
 
 ### Other
