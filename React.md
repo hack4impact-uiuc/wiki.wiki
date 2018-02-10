@@ -1,6 +1,6 @@
 React is a very popular library for creating user interfaces. React is component-based and declarative. It allows you to compose an interface built up with a bunch of small components, with each component having its own functionality and all the HTML/CSS/JS. The Component-based architecture is like same writing a regular program that is built up of a bunch of functions, but instead, you’re applying this to components, where you have multiple small components that build up the UI. This allows you to encapsulate complexity into components, and then bring together these components to build the overall interface. 
 
-As an example, we create a Component called Demo, where it renders an `h1` and an `OtherComponent` component. 
+As an example, we create a Component called Demo, where it renders a `h1` and an `OtherComponent` component. 
 ```Javascript
 import OtherComponent from './'
 export default class Demo extends Component {
