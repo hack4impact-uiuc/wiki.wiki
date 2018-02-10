@@ -13,6 +13,7 @@
 
 ### Other
 - [[Windows Subsystem for Linux Setup]]
+- [[Mac Setup]]
 - [[Git Reference Guide]]
 - [[Command Line]]
 
