@@ -1,3 +1,8 @@
+### Basics
+- [[Home]]
+- [[Who are we]]
+- [[FAQs]]
+
 ### Frontend
 - [[React]]
 - [[Other Frontend Resources]]
@@ -18,7 +23,3 @@
 - [[Mac Setup]]
 - [[Git Reference Guide]]
 - [[Command Line]]
-
-
-### FAQ
-- [[FAQ]]
