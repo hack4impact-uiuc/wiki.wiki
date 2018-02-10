@@ -6,12 +6,12 @@ First, you must install and setup Python and Node.js on your computer. Here are 
 
 
 ## Others
-We've also used [GraphQL]() for the Backend to eliminate underfetching/overfetching and [MongoDB]() with React and [Relay]().
+We've also used [GraphQL]() for the Backend to eliminate underfetching/overfetching and [MongoDB]() with React and [Relay](). 
 
 ## Don't get Lost
 If you have any questions, check the FAQS and Glossary.
 
-Also, don't be afraid to ask your peers around you or in the #javascript, #python, #frontend, #backend channels!
+Also, don't be afraid to ask your peers around you or in the #javascript, #python, #frontend, #backend slack channels! 
 
 
 
