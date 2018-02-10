@@ -33,4 +33,6 @@ myfolder1  myfolder2  myfolder3  mytext.txt
 /home/myname$ cd ..
 /home$
 ```
+## Outside Resources
+- [Intro to Linux Terminal](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal)
 
