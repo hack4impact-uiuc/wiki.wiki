@@ -1,2 +1,20 @@
-# Mac Setup
+Setting up for Mac OS X is pretty simple. In this guide, we will install Python3.6 and Node.js on your computer via the command line. 
+
+First off, install HomeBrew, a savvy package manager for Mac. It saves lives. 
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+Next, we need to insert the Homebrew Directory at the top of your `PATH`. Thus, go to `~/.profile` and open it with your favorite text editor. Create the file if you don't have one and at the end of the file put in:
+```
+export PATH=/usr/local/bin:/usr/local/sbin:$PATH
+```
+Then, install and link python3
+```
+$ brew install python3
+$ brew link python3
+```
+To install Node.js, 
+
+
+
 
