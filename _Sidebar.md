@@ -1,6 +1,7 @@
 ### Basics
 - [[Home]]
 - [[Who are we]]
+- [[Development Guidelines]]
 - [[FAQs]]
 
 ### Frontend
