@@ -3,6 +3,7 @@
 - [[Who are we]]
 - [[Development Guidelines]]
 - [[FAQs]]
+- [[Reading Documentation]]
 
 ### Frontend
 - [[React]]
