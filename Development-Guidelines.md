@@ -3,3 +3,4 @@ Depending on your team, your Product Manager and/or Technical lead will be the g
 2. Move reusable code into function
 3. When editing an existing file, maintain the existing style as much as possible. This includes indenting, bracing, separator whitespace, etc.
 4. Variables should be organized and almost never be global.
+5. Provide function interfaces specifying what the function is doing and comment code with complicated logic
