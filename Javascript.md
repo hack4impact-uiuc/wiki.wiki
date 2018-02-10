@@ -1,5 +1,6 @@
 ## Javascript Conventions
-
+Try to follow [Airbnb's Styling Guidelines](https://github.com/airbnb/javascript) as much as possible. Here are some key points:
+- 
 
 
 
