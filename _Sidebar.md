@@ -1,7 +1,13 @@
 ### Frontend
 - [[Other Frontend Resources]]
 ### Backend
+- [[Understanding Backend]]
 - [[Other Backend Resources]]
+**Flask**
+- [[Flask Intro]]
+- [[Flask Resources]]
+
+
 
 
 ### Python
