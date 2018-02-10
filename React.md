@@ -32,4 +32,5 @@ Along with awesome, immutable state management in redux with React router to pro
 ## Explore More
 - [Official Docs & Tutorial](https://reactjs.org/docs/hello-world.html)
 - [Egghead Tutorial](https://egghead.io/courses/the-beginner-s-guide-to-reactjs)
+- [create-react-app](https://github.com/facebook/create-react-app) - boilerplate code we usually build up from
 
