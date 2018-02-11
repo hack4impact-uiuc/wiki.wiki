@@ -15,3 +15,6 @@ Some extensions you need:
 - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) - Awesome for debugging React and frontend
 - Find intellisense for CSS, HTML, Javascript, etc. 
 - You can find a ton of themes!
+
+
+jk
