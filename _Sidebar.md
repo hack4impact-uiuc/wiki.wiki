@@ -10,6 +10,7 @@
 - [[Other Frontend Resources]]
 ### Backend
 - [[Understanding Backend]]
+- [[REST APIs]]
 - [[Other Backend Resources]]
 
 **Flask**
