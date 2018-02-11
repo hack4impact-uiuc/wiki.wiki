@@ -5,6 +5,7 @@
 - [[FAQs]]
 - [[Reading Documentation]]
 - [[Looking into the Future]]
+- [[Take Home Exercises]]
 
 ### Frontend
 - [[HTML and CSS]]
