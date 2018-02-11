@@ -4,6 +4,7 @@
 - [[Development Guidelines]]
 - [[FAQs]]
 - [[Reading Documentation]]
+- [[Future Improvements]]
 
 ### Frontend
 - [[HTML and CSS]]
