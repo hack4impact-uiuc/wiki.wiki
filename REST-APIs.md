@@ -24,7 +24,7 @@ Instagram web servers will then perform certain functions that include searching
   }
 }
 ```
-In addition, REST API leverages the use of different HTTP functions especially `GET`,`POST`,`PUT`,`DELETE`. For the specific endpoint above, you would use `GET` to retrieve information, `POST` to add a new user(you wouldn't include the `/1234567` though, `PUT` to modify the user, and `DELETE` to delete the user. 
+In addition, REST API leverages the use of different HTTP functions especially `GET`,`POST`,`PUT`,`DELETE`. For the specific endpoint above, you would use `GET` to retrieve information, `POST` to add a new user(you wouldn't include the `/1234567` though), `PUT` to modify the user, and `DELETE` to delete the user. 
 
 
 
