@@ -4,3 +4,14 @@ Depending on your team, your Product Manager and/or Technical lead will be the g
 3. When editing an existing file, maintain the existing style as much as possible. This includes indenting, bracing, separator whitespace, etc.
 4. Variables should be organized and almost never be global.
 5. Provide function interfaces specifying what the function is doing and comment code with complicated logic
+
+## Use [VSCode](https://code.visualstudio.com/)
+It's much better. Just sayin..... DOWNLOAD NOW and you won't use another editor ever again.
+
+Some extensions you need:
+- [Project Manager](https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager)
+- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+- [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
+- [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) - Awesome for debugging React and frontend
+- Find intellisense for CSS, HTML, Javascript, etc. 
+- You can find a ton of themes!
