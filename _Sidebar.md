@@ -6,7 +6,7 @@
 - [[Reading Documentation]]
 
 ### Frontend
-- [[HTML/CSS]]
+- [[HTML and CSS]]
 - [[React]]
 - [[Other Frontend Resources]]
 ### Backend
