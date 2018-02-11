@@ -41,7 +41,7 @@ $ sudo apt-get update
 Then install Python 3 and pip:
 ```
 $ sudo apt-get install python3
-$ sudo apt-get install python-pip
+$ sudo apt-get install python3-pip
 ```
 
 Install virtualenv with pip:
