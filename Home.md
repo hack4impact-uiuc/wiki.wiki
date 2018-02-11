@@ -10,7 +10,7 @@ Look to the right nav bar for the list of topics!
 We've also used [GraphQL]() for the Backend to eliminate underfetching/overfetching and [MongoDB]() with React and [Relay](). 
 
 ## Author's Notes
-If you have any questions, check the FAQS and Glossary. As you learn, you will have to read a lot, whether it's here, the official documentation for a specific tool, blog posts, stack overflow, etc. We've put together our own resources and outside resources that we believe are awesome guides, but it's up to you to explore! :)
+If you have any questions, check the [[FAQs]] and Glossary. As you learn, you will have to read a lot, whether it's here, the official documentation for a specific tool, blog posts, stack overflow, etc. We've put together our own resources and outside resources that we believe are awesome guides, but it's up to you to explore! :)
 
 Also, don't be afraid to ask your peers around you or in the #javascript, #python, #frontend, #backend slack channels! 
 
