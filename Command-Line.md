@@ -76,6 +76,7 @@ Vim is a text editor that runs directly through the command line. As someone new
 ```
 $ vim mycode.py
 ```
+Press `i` to go into vim's insert mode, and text can be added or edited. To get out of vim, press `Esc` to go back into command mode, and then type `:wq` to save changes and quit or `:q!` to quit without saving changes.
 ## Outside Resources
 - [Intro to Linux Terminal](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal)
 
