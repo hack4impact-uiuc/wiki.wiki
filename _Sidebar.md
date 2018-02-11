@@ -14,7 +14,7 @@
 - [[REST APIs]]
 - [[Other Backend Resources]]
 
-**Flask**
+### Flask
 
 - [[Flask Intro]]
 - [[Our Flask Boilerplate]]
