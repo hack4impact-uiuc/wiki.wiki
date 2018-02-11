@@ -33,4 +33,10 @@ Along with awesome, immutable state management in redux with React router to pro
 - [Official Docs & Tutorial](https://reactjs.org/docs/hello-world.html)
 - [Egghead Tutorial](https://egghead.io/courses/the-beginner-s-guide-to-reactjs)
 - [create-react-app](https://github.com/facebook/create-react-app) - boilerplate code we usually build up from
+- [I wish I knew these before diving into React](https://engineering.opsgenie.com/i-wish-i-knew-these-before-diving-into-react-301e0ee2e488)
+- [How to structure React Components](https://reallifeprogramming.com/how-to-structure-components-in-react-54fc43e71546)
+- [8 Things to learn before learning Redux](https://www.robinwieruch.de/learn-react-before-using-redux/)
+- [React State & Redux State](https://spin.atomicobject.com/2017/06/07/react-state-vs-redux-state/)
+- [Compilation of React Patterns and Tips](https://vasanthk.gitbooks.io/react-bits/)
+- [Handling States in React](https://medium.freecodecamp.org/handling-state-in-react-four-immutable-approaches-to-consider-d1f5c00249d5)
 
