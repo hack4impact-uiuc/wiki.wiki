@@ -13,7 +13,7 @@
 - [[Other Frontend Resources]]
 - [[Redux]]
 ### Backend
-- [[Understanding Backend]]
+- [[Our REST API Specification ]]
 - [[REST APIs]]
 - [[Other Backend Resources]]
 
