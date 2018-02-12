@@ -22,6 +22,11 @@ $ brew upgrade node
 ```
 The full article is [here](http://blog.teamtreehouse.com/install-node-js-npm-mac)
 
+Next, check the version of node
+```
+$ node -v
+```
+It should version `8.something.something`
 
 
 
