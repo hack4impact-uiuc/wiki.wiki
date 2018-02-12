@@ -15,8 +15,12 @@ $ brew install python3
 $ brew link python3
 ```
 ### Installing Node.js
-
-
+```
+$ brew install node
+$ brew update
+$ brew upgrade node
+```
+The full article is [here](http://blog.teamtreehouse.com/install-node-js-npm-mac)
 
 
 
