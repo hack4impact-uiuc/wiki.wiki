@@ -1,5 +1,5 @@
 # Welcome to the Hack4Impact UIUC Wiki!
-**Currently Work in Progress**
+**Currently Work in Progress - yes, i know, some links don't work**
 
 This is the wiki for most of the technologies we use at Hack4Impact, covering all sorts of information you will need to start developing along with some formal and explanatory documentation. You should be able to find most of your questions here. We generally use [Flask](https://github.com/hack4impact-uiuc/wiki/wiki/Flask-Intro) to build our backend REST API service, [Postgres]() as our persistent data store and [React]() as our Frontend Library. 
 
