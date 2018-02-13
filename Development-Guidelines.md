@@ -17,4 +17,4 @@ Some extensions you need:
 - You can find a ton of themes!
 
 
-jk
+jk - find something you like and stick to it
