@@ -1,6 +1,6 @@
 ### Basics
 - [[Home]]
-- [[Who are we]]
+- [[Who we are]]
 - [[Development Guidelines]]
 - [[FAQs]]
 - [[Reading Documentation]]
