@@ -57,7 +57,7 @@ This will be a boolean that will show `success` whenever the status code is 200 
 
 
 ### Flask Boilerplate 
-Flask boilerplate will include a utility helper function to create responses. Look at the code in `/api/utils.py` [here](https://github.com/tko22/flask-boilerplate/blob/master/api/utils.py)for more information on how to use it and how it works. 
+Flask boilerplate will include a utility helper function to create responses. Look at the code in `/api/utils.py` [here](https://github.com/tko22/flask-boilerplate/blob/master/api/utils.py) for more information on how to use it and how it works. 
 
 ## Future Improvements
 Unless we use status codes extensively, utilizing the different standardized meanings of what codes 201, 203, 404, etc. mean, they don't provide those who are calling the API with much information. Thus, having specific status string codes in the response JSON under a `status` field may be a possibility. The [Google Maps API](https://developers.google.com/places/web-service/details) actually utilizes this. I believe easier development for both developers in backend and frontend teams(they don't have to look at the documentation to figure out what 304 means) outweighs the slight disadvantage of string vs integer comparisons (although javascript string comparison might just be as fast in some scenarios ).
