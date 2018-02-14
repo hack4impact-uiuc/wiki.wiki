@@ -24,10 +24,12 @@ export default class Demo extends Component {
 Many of the applications we will be building will utilize React. This is because:
 - Working with and manipulating the DOM is hard, especially for more complicated applications. 
 - React is Javascript and has a very small API, allowing one to pick up very fast
-- React is **declaritive**, meaning we describe User Interfaces with React and tell it what we want (not how to do it)
+- React is **declarative**, meaning we describe User Interfaces with React and tell it what we want (not how to do it)
 - You can use reusable, composable, and stateful components in React
 
-Along with awesome, immutable state management in redux with React router to provide it with multiple pages, React is a powerful tool that we trust for building the Frontend for many of our applications.
+Along with awesome, immutable state management in redux with React router to provide it with multiple pages, React is a powerful tool that we trust for building the Frontend for many of our applications. 
+
+We generally will use vanilla React with create-react-app. However, it has a huge learning curve for beginners, having to learn client-side routing, page layout, Single Page applications, etc. We are currently trying to figure out the best way to teach this since many applications will require the use of Redux, React Router, and Flow (type checking since `propTypes` have been deprecated), which is a ton of stuff to learn in a short timespan we give you.
 
 ## Explore More
 - [Official Docs & Tutorial](https://reactjs.org/docs/hello-world.html)
