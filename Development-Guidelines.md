@@ -13,7 +13,12 @@ Some extensions you need:
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 - [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) - Awesome for debugging React and frontend
-- Find intellisense for CSS, HTML, Javascript, etc. 
+- https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
+- https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag
+- https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+- https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets
+- https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion
+- https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets
 - You can find a ton of themes!
 
 
