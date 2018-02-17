@@ -19,6 +19,9 @@ Some extensions you need:
 - https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets
 - https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion
 - https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets
+- https://marketplace.visualstudio.com/items?itemName=TwentyChung.jsx
+- https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script
+- https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 - You can find a ton of themes!
 
 
