@@ -23,10 +23,6 @@ Good: /users/1
 Bad: /users?id=1
 ```
 3. Keep URLs as short as possible
-4. Create URLs that follow the hierarchy of the resources. Ex: get the email of the User with id=1
-```
-/users/1/email
-```
 
 ## Response JSON format
 Always use JSON as your response since Javascript parses it real fast. **ALL** your responses should look like this: 
@@ -38,14 +34,14 @@ Always use JSON as your response since Javascript parses it real fast. **ALL** y
   "success": true
 }
 ```
-where `results` should hold a dictionary of your data that you want to send. 
+where `result` should hold a dictionary of your data that you want to send. 
 
 **Status Codes**
 
 Your status codes should be shown in the attribute `code` and in the HTTP Response Header. Here are some main ones:
-- **200** -- OK
-- **400** -- Bad Request - identifier doesn't point to any resource, forbidden, missing data, etc.
-- **500** -- Internal Server Error - server screwed up
+- **2xx** -- OK
+- **4xx** -- Bad Request - identifier doesn't point to any resource, forbidden, missing data, etc.
+- **5xx** -- Internal Server Error - server screwed up
 
 **Message**
 
