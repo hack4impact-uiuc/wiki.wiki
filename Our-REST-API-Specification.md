@@ -12,7 +12,7 @@ This specification is not meant to be a stringent one. It's more a specific guid
 
 ## Sensible Resource Names
 Creating good resource names will allow frontend developers and yourself easily navigate the API. 
-1. Use plural nouns, everything as lowercase, and use `_` or `-` to for spaces
+1. Use plural nouns, everything as lowercase, and use `_` for spaces
 ```
 Good: /users
 Bad: /user
@@ -34,7 +34,7 @@ Always use JSON as your response since Javascript parses it real fast. **ALL** y
   "success": true
 }
 ```
-where `result` should hold a dictionary of your data that you want to send. 
+where `result` should hold a dictionary of your data that you want to send. The key of this dictionary should be the result's type and the value should be the actual result data. See a more detailed rationale [here](https://medium.com/@shazow/how-i-design-json-api-responses-71900f00f2db#4bab)
 
 **Status Codes**
 
