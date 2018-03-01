@@ -166,6 +166,7 @@ Third, especially because of convention #5, it is more likely to create typos wh
 If you are interested in general coding style, what makes good and bad code, what is considered good practice, and _why_ (which you should be), here are some resources to look into. Note that these are very high level and don't focus on language/framework specific things. They cover more about the _why_ sections of our flask conventions:
 * ["The Fundamental Theorem of Software Engineering"](https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering)
 * [Indirection vs Abstraction](https://softwareengineering.stackexchange.com/questions/111756/what-is-the-difference-between-layer-of-abstraction-and-level-of-indirection)
+* [Leaky Abstractions](https://youtu.be/gRsyY0kzXfw)
 * [Separation of Concerns](https://youtu.be/0ZNIQOO2sfA)
 * [Coupling and Cohesion](https://stackoverflow.com/questions/39946/coupling-and-cohesion)
 * [High Cohesion and Low Coupling](https://stackoverflow.com/questions/3085285/cohesion-coupling)
