@@ -103,7 +103,7 @@ def users():
 
 # good
 @app.route('/users', methods = ['GET'])
-def get_all_users():
+def get_users():
     return create_response({ 'users': db.get('users') })
 
 @app.route('/users', methods = ['POST'])
@@ -121,7 +121,7 @@ We want to have good separation of concerns to maximize code readability. When r
 ```python
 # bad
 @app.route('/users', methods = ['GET'])
-def get_all_users():
+def get_users():
     return create_response({ 'users': db.get('users') })
 
 @app.route('/users/<id>', methods = ['GET'])
@@ -139,7 +139,7 @@ USERS_URL = '/users'
 USERS_ID_URL = '/users/<id>'
 
 @app.route(USERS_URL, methods = ['GET'])
-def get_all_users():
+def get_users():
     return create_response({ 'users': db.get('users') })
 
 @app.route(USERS_ID_URL, methods = ['GET'])
