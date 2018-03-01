@@ -1,5 +1,3 @@
-# Flask API Code Style
-
 Flask provides many ways to write endpoints, but here are the conventions H4I projects should follow:
 
 ### 1) Write your endpoint logic under the route decorator
