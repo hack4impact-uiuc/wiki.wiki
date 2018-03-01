@@ -160,7 +160,7 @@ First, this explicitly states all the endpoint urls that will be used in the fla
 
 Second, creating a binding to a constant string defined elsewhere prevents typos and creating sneaky bugs (a typo will compile without errors but won't work as expected during runtime, whereas a typo of a variable will throw an error that is easy to track). 
 
-Third, especially because of convention #2, it is more likely to create typos when the same string (by value) is created multiple times. 
+Third, especially because of convention #5, it is more likely to create typos when the same string (by value) is created multiple times. 
 
 ### More on coding style
 If you are interested in general coding style, what makes good and bad code, what is considered good practice, and _why_ (which you should be), here are some resources to look into. Note that these are very high level and don't focus on language/framework specific things. They cover more about the _why_ sections of our flask conventions:
