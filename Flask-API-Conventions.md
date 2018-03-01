@@ -1,6 +1,66 @@
 Flask provides many ways to write endpoints, but here are the conventions H4I projects should follow:
 
-### 1) Write your endpoint logic under the route decorator
+### 1) Follow our [REST API Spec](https://github.com/hack4impact-uiuc/wiki/wiki/Our-REST-API-Specification)
+```
+# bad
+Not following the spec
+
+# good
+Following the spec!
+```
+
+### 2) Use the `create_response` util function
+
+```python
+# bad
+@app.route('/users', methods = ['GET'])
+def get_users():
+    data = {
+        'users': db.get('users')
+    }
+    response = {
+        'success': True,
+        'code': 200,
+        'message': '',
+        'result': data
+    }
+    return jsonify(response), status
+
+# good
+@app.route('/users', methods = ['GET'])
+def get_users():
+    data = {
+        'users': db.get('users')
+    }
+    return create_response(data)
+```
+
+**Why?**
+
+The `create_response` abstracts away the nitty-gritty details and mechanics of sending a response. It ensures that all the responses sent from our API have a consistent format, which makes it easier for clients that consume it.
+
+### 3) Follow the format of the `data` parameter in `create_response`
+
+```python
+# bad
+@app.route('/users', methods = ['GET'])
+def get_users():
+    return create_response(db.get('users'))
+
+# good
+@app.route('/users', methods = ['GET'])
+def get_users():
+    data = {
+        'users': db.get('users')
+    }
+    return create_response(data)
+```
+
+**Why?**
+
+Using descriptive keys provides a type checking mechanism for a client consuming our API. They will be able to ensure that they are getting what they expect. Read [this](https://medium.com/@shazow/how-i-design-json-api-responses-71900f00f2db) for more details.
+
+### 4) Write your endpoint logic under the route decorator
 
 ```python
 # bad
@@ -26,9 +86,9 @@ def get_users():
 
 **Why?** 
 
-Although it's generally good practice to isolate functions for specific tasks, in this case, we don't want to decouple the endpoint logic with the endpoint declaration (the decorator). Doing so adds an unnecessary layer of indirection.
+Although it's generally good practice to isolate functions for specific tasks, in this case, we don't want to decouple the endpoint logic with the endpoint declaration (the decorator). Doing so adds an unnecessary level of indirection.
 
-### 2) Write the logic for only one request type per endpoint. You can create multiple endpoint declarations for the same endpoint url.
+### 5) Write the logic for only one request type per endpoint. You can create multiple endpoint declarations for the same endpoint url.
 
 ```python
 # bad
@@ -47,7 +107,7 @@ def get_all_users():
     return create_response({ 'users': db.get('users') })
 
 @app.route('/users', methods = ['POST'])
-def get_all_users():
+def create_user():
     body = request.get_json()
     user = db.create('users', body)
     return create_response({ 'user': user }, status=201)
@@ -55,9 +115,9 @@ def get_all_users():
 
 **Why?** 
 
-We want to have good separation of concerns to maximize code readability. When reading a flask view file, you want to be able to quickly match an endpoint + type of request with its response logic. Grouping all the types of requests makes it harder to identify the corresponding response logic. However, we still want to maintain coupling between the endpoint logic and declaration, which is why we shouldn't take the approach that was deemed bad in #1.
+We want to have good separation of concerns to maximize code readability. When reading a flask view file, you want to be able to quickly match an endpoint + type of request with its response logic. Grouping all the types of requests makes it harder to identify the corresponding response logic. However, we still want to maintain coupling between the endpoint logic and declaration, which is why we shouldn't take the approach that was deemed bad in #4.
 
-### 3) Use constants for endpoint urls
+### 6) Use constants for endpoint urls
 ```python
 # bad
 @app.route('/users', methods = ['GET'])
@@ -69,7 +129,7 @@ def get_user_by_id():
     return create_response({ 'users': db.get_by_id('users', int(id)) })
 
 @app.route('/users', methods = ['POST'])
-def get_all_users():
+def create_user():
     body = request.get_json()
     user = db.create('users', body)
     return create_response({ 'user': user }, status=201)
@@ -87,12 +147,12 @@ def get_user_by_id():
     return create_response({ 'users': db.get_by_id('users', int(id)) })
 
 @app.route(USERS_URL, methods = ['POST'])
-def get_all_users():
+def create_user():
     body = request.get_json()
     user = db.create('users', body)
     return create_response({ 'user': user }, status=201)
 ```
-Note: This convention was not used in the first two examples because this rule is introduced afterwards.
+Note: This convention was not used in the previous examples because this rule is introduced afterwards.
 
 **Why?** 
 
