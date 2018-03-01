@@ -12,18 +12,17 @@
 - [[React]]
 - [[Other Frontend Resources]]
 - [[Redux]]
+
 ### Backend
 - [[Our REST API Specification ]]
 - [[REST APIs]]
 - [[Other Backend Resources]]
 - [[Databases]]
 
-**Flask**
+### Flask
 - [[Flask Intro]]
 - [[Our Flask Boilerplate]]
 - [Database Interactions and TroubleShooting](https://github.com/tko22/flask-boilerplate/blob/master/docs/databases.md)
-
-
 
 ### Other
 - [[Python]]
