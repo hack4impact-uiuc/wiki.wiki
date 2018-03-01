@@ -23,6 +23,7 @@
 - [[Flask Intro]]
 - [[Our Flask Boilerplate]]
 - [Database Interactions and TroubleShooting](https://github.com/tko22/flask-boilerplate/blob/master/docs/databases.md)
+- [[Flask API Conventions]]
 
 ### Other
 - [[Python]]
