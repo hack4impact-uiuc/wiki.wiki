@@ -117,16 +117,34 @@ def create_user():
 
 We want to have good separation of concerns to maximize code readability. When reading a flask view file, you want to be able to quickly match an endpoint + type of request with its response logic. Grouping all the types of requests makes it harder to identify the corresponding response logic. However, we still want to maintain coupling between the endpoint logic and declaration, which is why we shouldn't take the approach that was deemed bad in #4.
 
-### 6) Use constants for endpoint urls
+### 6) Cast `id`s to `int` in the endpoint url
+
+```python
+# bad
+@app.route('/users/<user_id>', methods = ['GET'])
+def get_user_by_id(user_id):
+    return create_response({ 'users': db.get_by_id('users', int(user_id)) })
+
+# good
+@app.route('/users/<int:user_id>', methods = ['GET'])
+def get_user_by_id(user_id):
+    return create_response({ 'users': db.get_by_id('users', user_id) })
+```
+
+**Why?**
+
+This makes it more clear and ensures that `user_id` is always a number (by default it is a string). This prevents the developer from having to explicitly cast to in `int` everywhere else `user_id` is used in the endpoint, therefore making it less prone to human error.
+
+### 7) Use constants for endpoint urls
 ```python
 # bad
 @app.route('/users', methods = ['GET'])
 def get_users():
     return create_response({ 'users': db.get('users') })
 
-@app.route('/users/<id>', methods = ['GET'])
-def get_user_by_id():
-    return create_response({ 'users': db.get_by_id('users', int(id)) })
+@app.route('/users/<int:user_id>', methods = ['GET'])
+def get_user_by_id(user_id):
+    return create_response({ 'users': db.get_by_id('users', user_id) })
 
 @app.route('/users', methods = ['POST'])
 def create_user():
@@ -136,15 +154,15 @@ def create_user():
 
 # good
 USERS_URL = '/users'
-USERS_ID_URL = '/users/<id>'
+USERS_ID_URL = '/users/<int:user_id>'
 
 @app.route(USERS_URL, methods = ['GET'])
 def get_users():
     return create_response({ 'users': db.get('users') })
 
 @app.route(USERS_ID_URL, methods = ['GET'])
-def get_user_by_id():
-    return create_response({ 'users': db.get_by_id('users', int(id)) })
+def get_user_by_id(user_id):
+    return create_response({ 'users': db.get_by_id('users', user_id) })
 
 @app.route(USERS_URL, methods = ['POST'])
 def create_user():
