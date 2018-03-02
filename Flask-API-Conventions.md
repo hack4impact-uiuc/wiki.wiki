@@ -1,4 +1,4 @@
-Flask provides many ways to write endpoints, but here are the conventions H4I projects should follow:
+Flask provides many ways to write endpoints, but here are the conventions H4I projects should follow. Note that some of the "good" examples are later proven to be "bad", so make sure you account for all the conventions!
 
 ### 1) Follow our [REST API Spec](https://github.com/hack4impact-uiuc/wiki/wiki/Our-REST-API-Specification)
 ```
@@ -117,7 +117,25 @@ def create_user():
 
 We want to have good separation of concerns to maximize code readability. When reading a flask view file, you want to be able to quickly match an endpoint + type of request with its response logic. Grouping all the types of requests makes it harder to identify the corresponding response logic. However, we still want to maintain coupling between the endpoint logic and declaration, which is why we shouldn't take the approach that was deemed bad in #4.
 
-### 6) Cast `id`s to `int` in the endpoint url
+### 6) Use `<model>_id` instead of just `<id>` in endpoint urls
+
+```python
+# bad
+@app.route('/users/<id>', methods = ['GET'])
+def get_user_by_id(id):
+    return create_response({ 'users': db.get_by_id('users', int(id)) })
+
+# good
+@app.route('/users/<user_id>', methods = ['GET'])
+def get_user_by_id(user_id):
+    return create_response({ 'users': db.get_by_id('users', int(user_id)) })
+```
+
+**Why?**
+
+`id` is a built in function in python, so we don't want our variables to be named the same. Also, using `<model>_id` is much more descriptive, _especially_ to distinguish a property like `id` that every model has.
+
+### 7) Cast `id`s to `int` in the endpoint url
 
 ```python
 # bad
@@ -135,7 +153,7 @@ def get_user_by_id(user_id):
 
 This makes it more clear and ensures that `user_id` is always a number (by default it is a string). This prevents the developer from having to explicitly cast to in `int` everywhere else `user_id` is used in the endpoint, therefore making it less prone to human error.
 
-### 7) Use constants for endpoint urls
+### 8) Use constants for endpoint urls
 ```python
 # bad
 @app.route('/users', methods = ['GET'])
@@ -170,7 +188,6 @@ def create_user():
     user = db.create('users', body)
     return create_response({ 'user': user }, status=201)
 ```
-Note: This convention was not used in the previous examples because this rule is introduced afterwards.
 
 **Why?** 
 
