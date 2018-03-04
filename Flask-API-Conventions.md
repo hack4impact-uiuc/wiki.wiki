@@ -37,7 +37,7 @@ def get_users():
 
 **Why?**
 
-The `create_response` abstracts away the nitty-gritty details and mechanics of sending a response. It ensures that all the responses sent from our API have a consistent format, which makes it easier for clients that consume it.
+The `create_response` abstracts away the nitty-gritty details and mechanics of sending a response. It ensures that all the responses sent from our API have a consistent format, which makes it easier for clients that consume it. Note that `create_response` is a function that we have written internally.
 
 ### 3) Follow the format of the `data` parameter in `create_response`
 
