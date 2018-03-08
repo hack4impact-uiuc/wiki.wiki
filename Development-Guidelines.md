@@ -13,15 +13,17 @@ Some extensions you need:
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 - [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) - Awesome for debugging React and frontend
-- https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
-- https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag
-- https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
-- https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets
-- https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion
-- https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets
-- https://marketplace.visualstudio.com/items?itemName=TwentyChung.jsx
-- https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script
-- https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+- [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+- [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek) - peeks the css for your HTML Elements
+- [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+- [Eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- [HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets)
+- [CSS Class Completions](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion)
+- [Javascript Snippets](https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets)
+- [JSX](https://marketplace.visualstudio.com/items?itemName=TwentyChung.jsx_)
+- [NPM Support](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script)
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense)
 - You can find a ton of themes!
 
 
