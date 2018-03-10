@@ -1,6 +1,8 @@
-This is an example of how to use redux to go "full circle." There are a lot of files to keep track of, but don't worry, each one is fairly simple by itself. 
+This is an example of how to use redux to go "full circle." This goes over the _how_ of redux, i.e. how to use it and start writing some redux related code. To understand the what or the why, please look [here](https://github.com/hack4impact-uiuc/wiki/wiki/Redux) (still a WIP).
 
 This wiki page is based on [this PR](https://github.com/hack4impact-uiuc/nnb-frontend/pull/91/files) that adds edit mode to NNB. It mainly deals with the boolean state of `isEditing`. However, it should be fairly similar to anything else you might want to do with redux.
+
+There are a lot of files to keep track of, but fear not, each one is fairly simple by itself. 
 
 ### 1) Create your "slice" in the redux store 
 
