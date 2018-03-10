@@ -196,15 +196,18 @@ Install the [redux devtools browser extension](https://github.com/gaearon/redux-
 The redux devtools are hella dope, but it's also a reflection of how dope redux itself is.
 
 When you start the app, your store should look something like this:
-![redux devtools init](../images/redux_devtools_init.png)
+
+![redux devtools init](https://raw.githubusercontent.com/hack4impact-uiuc/wiki/master/images/redux_devtools_init.png)
 
 Notice that it's a reflection of your `initialState`.
 
 Click the button in the `Edit` component and watch the state update:
-![redux devtools init](../images/redux_devtools_state.png)
+
+![redux devtools init](https://raw.githubusercontent.com/hack4impact-uiuc/wiki/master/images/redux_devtools_state.png)
 
 You can also see exactly what changed in the `diff` tab:
-![redux devtools init](../images/redux_devtools_diff.png)
+
+![redux devtools init](https://raw.githubusercontent.com/hack4impact-uiuc/wiki/master/images/redux_devtools_diff.png)
 
 **AND** you can time travel! Click the arrows in the timeline to rewind and replay the actions! Ain't that **HELLA DOPE**???
 
