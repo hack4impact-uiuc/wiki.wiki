@@ -111,6 +111,8 @@ Recall that a reducer is simply a *pure* function `f(currentState, action) => ne
 
 **IMPORTANT**: Given the type of action, it's job is to return what the next app state should look like. It's *very important* that you maintain that this function is _pure_, i.e. it does NOT mutate the state, and does NOT cause side effects. Read more [here](https://medium.freecodecamp.org/why-redux-needs-reducers-to-be-pure-functions-d438c58ae468).
 
+Here we are making use of the [spread operator](https://redux.js.org/recipes/using-object-spread-operator) to make a new copy of the state object. This syntax allows us to concisely create a new, unmutated copy of the state object and change the specified keys.
+
 The `switch` statement above makes use of the [fall through feature](https://stackoverflow.com/questions/13207927/switch-statement-multiple-cases-in-javascript).
 
 ### 7) Add reducer to rootReducer
