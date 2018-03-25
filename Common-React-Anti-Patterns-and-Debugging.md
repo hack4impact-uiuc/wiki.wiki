@@ -1,10 +1,11 @@
 This read is highly recommended if you are just beginning to work with React. Many common problems arise to all developers working with this new paradigm of UI development. I've also included different ways of writing code syntatically in the examples in React
 
-## 1. use setState()
+## 1. use `setState()`
 Use `this.setState()` to change state. It triggers a re-render. `this.state.someValue = value` does not trigger a re-render. 
 
 ## 2. `setState()` is asynchrounous 
-> setState() does not always immediately update the component. It may batch or defer the update until later. This makes reading this.state right after calling setState() a potential pitfal[Official docs](https://reactjs.org/docs/react-component.html#setstate). 
+> setState() does not always immediately update the component. It may batch or defer the update until later. This makes reading this.state right after calling setState() a potential pitfall. - [Official docs](https://reactjs.org/docs/react-component.html#setstate)
+
 Take this a Component that takes in prop `increment`, which defines how much is incremented when the button is pressed.
 ```Javascript
 class Component extends React.Component {
@@ -68,7 +69,7 @@ class MyComponent extends React.Component {
 }
 ```
 ## 4. Props vs State
-As a rule of thumb, if a certain prop that you pass into a Component *does not* change inside that Component, directly access props and do not set a state attribute to equal that prop. 
+As a rule of thumb, if a certain prop that you pass into a Component **does not** change inside that Component, directly access props and do not set a state attribute equal to that prop. 
 ```Javascript
 // BAD
 class TextBoxComponent extends React.Component{
@@ -97,6 +98,7 @@ class TextBoxComponent extends React.Component{
     }
 }
 ```
+### Explanation
 For example, say we have a Parent Component that passes a prop to a text box Component that will display that prop value. 
 ```Javascript 
 class ParentComponent extends React.Component {
@@ -229,4 +231,4 @@ class TextBoxComponent extends React.Component{
 ```
 Note that you could don't need to use the constructor to intialize `this.state`.
 ### Debugging
-Much of debugging react is dealing with Components not re-rendering. If something is not changing when it's supposed to, or it's not rendering, check your state and how you change it. Is your element using props instead of the state? Are you correctly doing everything that was mentioned above? 
+Much of debugging react is dealing with Components not re-rendering. If something is not changing when it's supposed to, or it's not rendering, check your state and how you change it. Is your element using props instead of the state? Are you correctly doing everything that was mentioned above? Try to print out your states for every render or use the React Chrome Extension dev tools. 
