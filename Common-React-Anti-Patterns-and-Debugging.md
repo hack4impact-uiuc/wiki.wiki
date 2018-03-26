@@ -6,9 +6,9 @@ Use `this.setState()` to change state. It triggers a re-render. `this.state.some
 ## 2. `setState()` is asynchrounous 
 > setState() does not always immediately update the component. It may batch or defer the update until later. This makes reading this.state right after calling setState() a potential pitfall. - [Official docs](https://reactjs.org/docs/react-component.html#setstate)
 
-Take this a Component that takes in prop `increment`, which defines how much is incremented when the button is pressed.
+For example, MyComponent takes in prop `increment`, which defines how much is incremented when the button is pressed.
 ```Javascript
-class Component extends React.Component {
+class MyComponent extends React.Component {
     state = {
         number: 0
     }
