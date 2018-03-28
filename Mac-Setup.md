@@ -9,10 +9,14 @@ Next, we need to insert the Homebrew Directory at the top of your `PATH`. Thus, 
 export PATH=/usr/local/bin:/usr/local/sbin:$PATH
 ```
 ### Installing Python3
-Install and link python3 and pip3
+Install and link python3 and pip3 (pip3 comes with python3)
 ```
 $ brew install python3
 $ brew link python3
+```
+Then, install Pipenv:
+```
+$ brew install pipenv
 ```
 ### Installing Node.js
 ```
