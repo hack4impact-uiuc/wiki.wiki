@@ -208,7 +208,7 @@ class TextBoxComponent extends React.Component{
     }
 }
 ```
-Of course, this wouldn't make sense if there isn't logic that may change the text inside `TextBoxComponent` and you would accomplish the same thing with directly accessing the props shown in #4. Now, if you have a button that's changing the text inside the `<p>` tags, then you would use the state because there is additional logic in `TextBoxComponent`.
+Of course, this wouldn't make sense if there isn't logic that may change the text inside `TextBoxComponent` and you would accomplish the same thing with directly accessing the props shown in #4. Now, if you have a button that's changing the text inside the `<p>` tags, then you would use the state because there is additional logic in `TextBoxComponent`. Note that `ComponentWillRecieveProps` and a couple more lifecycle functions will be deprecated in React 17, which will require the use of another [new function](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html). For now, don't worry about it.
 ```Javascript
 class TextBoxComponent extends React.Component{
     state = {
