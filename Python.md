@@ -7,3 +7,4 @@ Python is an awesome interpretive language. It allows for quick prototyping alon
 
 - [learnpython.org/](https://www.learnpython.org/)
 - [Learn python in 10 minutes](https://www.stavros.io/tutorials/python/)
+- [Hitchhikers guide to Python[(http://docs.python-guide.org/en/latest/)
