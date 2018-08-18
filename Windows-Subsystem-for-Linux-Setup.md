@@ -44,9 +44,10 @@ $ sudo apt-get install python3
 $ sudo apt-get install python3-pip
 ```
 
-Install virtualenv with pip:
+Install virtualenv and pipenvwith pip:
 ```
 $ pip install virtualenv
+$ pip install pipenv
 ```
 
 Remember to work in virtual environments for your projects!
