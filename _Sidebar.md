@@ -24,9 +24,9 @@
 ### Flask
 - [[Flask Intro]]
 - [[Our Flask Boilerplate]]
-- [Database Interactions and TroubleShooting](https://github.com/tko22/flask-boilerplate/blob/master/docs/databases.md)
+- [Database Interactions and TroubleShooting](https://github.com/tko22/flask-boilerplate/wiki/Database-Interactions)
 - [[Flask API Conventions]]
-- [Flask + Postgres Heroku Deployment](https://github.com/tko22/flask-boilerplate/blob/master/docs/heroku.md)
+- [Flask + Postgres Heroku Deployment](https://github.com/tko22/flask-boilerplate/wiki/Heroku-Deployment)
 
 ### Other
 - [[Python]]
