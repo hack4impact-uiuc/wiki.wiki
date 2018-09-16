@@ -40,6 +40,8 @@ $ sudo apt-get update
 
 Then install Python 3 and pip:
 ```
+$ sudo apt-get install software-properties-common
+$ sudo add-apt-repository ppa:deadsnakes/ppa
 $ sudo apt-get install python3
 $ sudo apt-get install python3-pip
 ```
