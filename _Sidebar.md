@@ -32,6 +32,7 @@
 - [[Python]]
 - [[Javascript]]
 - [[Windows Subsystem for Linux Setup]]
+- [[Regular Windows setup]]
 - [[Mac Setup]]
 - [[Git Reference Guide]]
 - [[Command Line]]
