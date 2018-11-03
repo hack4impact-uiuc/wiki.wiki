@@ -30,3 +30,8 @@ Close and Reopen your terminal, and you should see the nodejs and npm version wh
 $ node -v
 $ npm -V
 ```
+
+## install git
+```
+$ choco install git
+```
