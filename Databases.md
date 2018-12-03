@@ -1,7 +1,7 @@
 # Databases
 (taken from [Upenn's wiki](https://github.com/hack4impact/wiki/blob/master/tech/databases/databases.md) with slight changes)
 
-Look into [flask-boilerplate's wiki](https://github.com/tko22/flask-boilerplate/wiki/Database-Interactions) for more Flask/SQLAlchemy specific database interactions.
+Look into [flask-boilerplate's wiki](https://github.com/tko22/flask-boilerplate/wiki/Database-Interactions) for more Flask/SQLAlchemy specific database interactions as well as [database troubleshooting](https://github.com/tko22/flask-boilerplate/wiki/Troubleshooting).
 ## What is a database?
 * A **database** is a collection of organized information. In SQLAlchemy, which is the database system we use for Flask, you can think of this as a giant-ass excel sheet.
 
