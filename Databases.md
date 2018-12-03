@@ -15,7 +15,7 @@ Look into [flask-boilerplate's wiki](https://github.com/tko22/flask-boilerplate/
     * Each table should have a different set of columns.
     * Tables are a way of encoding logical separation of entries in your database.
 
-<img src="./databases-tables.png?raw=true" alt="Database Tables" width="200" />
+<img src="https://github.com/hack4impact/wiki/blob/master/tech/databases/databases-tables.png" alt="Database Tables" width="200" />
 
 Download [TablePlus](https://tableplus.io/) for Mac or [SQLelectron](https://sqlectron.github.io/) for a gui client view of SQL databases. 
 
