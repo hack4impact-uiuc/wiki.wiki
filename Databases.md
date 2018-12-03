@@ -9,7 +9,7 @@ Look into [flask-boilerplate's wiki](https://github.com/tko22/flask-boilerplate/
 
 * A **column** can be thought of as a property/attribute of an entry.
 
-<img src="./databases-row-column.png?raw=true" alt="Database Rows & Columns" width="750" />
+<img src="https://raw.githubusercontent.com/hack4impact/wiki/master/tech/databases/databases-row-column.png?token=AadJjdXzy1lwI33VY60-CabbC0NTLV0Yks5cDvtswA%3D%3D" alt="Database Rows & Columns" width="750" />
 
 * A **table** is a group of entries.
     * Each table should have a different set of columns.
