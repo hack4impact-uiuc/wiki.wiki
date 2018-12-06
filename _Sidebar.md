@@ -14,6 +14,7 @@
 - [[Other Frontend Resources]]
 - [[Redux]]
 - [[Let's Add A Redux To It]]
+- [[React Resources]]
 
 ### Backend
 - [[Our REST API Specification ]]
