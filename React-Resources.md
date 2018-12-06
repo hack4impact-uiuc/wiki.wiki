@@ -8,4 +8,4 @@ A compilation of resources on working with React
 - [React-lazyload](https://github.com/jasonslyvia/react-lazyload)
 ## Very Commonly Used Libraries
 - [React router](https://github.com/ReactTraining/react-router)
-- [Reactstrap - bootstrap 4](https://reactstrap.github.io/)
+- [Reactstrap](https://reactstrap.github.io/) - bootstrap 4
