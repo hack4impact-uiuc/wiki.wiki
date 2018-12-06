@@ -1,6 +1,7 @@
 # React Resources
 A compilation of resources on working with React
 
+[Awesome React](https://github.com/enaqx/awesome-react) has a lot more, but I've condensed it to these.
 ## Libraries
 - [A lot of Styling Libraries](https://github.com/brillout/awesome-react-components) - I suggest you look at this
 - [Swup](https://github.com/gmrchk/swup) - a page transition library
