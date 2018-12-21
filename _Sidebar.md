@@ -10,7 +10,7 @@
 ### Frontend
 - [[HTML and CSS]]
 - [[React]]
-- [[Regularly used Javascript Syntax]]
+- [[Common Javascript Syntax in React]]
 - [[Common React Anti-Patterns and Debugging]]
 - [[Other Frontend Resources]]
 - [[Redux]]
