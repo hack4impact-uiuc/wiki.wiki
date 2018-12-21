@@ -30,7 +30,10 @@ Next, check the version of node
 ```
 $ node -v
 ```
-It should version `8.something.something`
+It should version `8.something.something`. Now, install yarn
+```
+npm install -g yarn
+```
 
 
 
