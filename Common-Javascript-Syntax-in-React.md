@@ -73,6 +73,7 @@ const func = () => {
 const func = () => (<p>Hi</p>)
 
 // note the parenthesis
+```
 ## Different Ways of writing React Components
 ```Javascript
 import React from 'react'
