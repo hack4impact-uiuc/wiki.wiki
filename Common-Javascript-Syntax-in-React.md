@@ -71,7 +71,8 @@ const func = () => {
 }
 // same as..
 const func = () => (<p>Hi</p>)
-
+// as well as...
+const func = () => <p>Hi</p>
 // note the parenthesis
 ```
 ## Different Ways of writing React Components
